@@ -1,5 +1,5 @@
 {
-    "version": "2.1.8",
+    "version": "2.1.9",
     "description": "One memory for all your AI assistants, built on your own computer. Engine and command line; the desktop window comes with the installer from coredence.com.",
     "homepage": "https://coredence.com/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/coredence/coredence/releases/download/v2.1.8/coredence-windows-2.1.8.zip",
-            "hash": "5f82b800159dd23d67e62f5b31d1da359abce1e01b32845a9e6c40530a99cbb8"
+            "url": "https://github.com/coredence/coredence/releases/download/v2.1.9/coredence-windows-2.1.9.zip",
+            "hash": "50794e0f5cf92e1e5ef832519949eddaa87860d93d5b9dcc9727efb885f98731"
         }
     },
     "extract_dir": "coredence",
